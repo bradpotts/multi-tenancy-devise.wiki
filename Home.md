@@ -11,4 +11,4 @@ Documentation is in progress.
 
 ### Step 2 - Configure ActionMailer
 + Signup will fail if there's no mailer function.
-++ Mailer is used for confirmation and password forget functions.
++ Mailer is used for confirmation and password forget functions.
