@@ -18,6 +18,7 @@ Documentation is in progress.
 + mount Subengine::Engine, :at => '/'
 
 ### Step 4 - Constrain the routs you want secured
-* Copy the two lines of code below.
+* Copy the **two** lines of code below.
 * Insert routes you want secure in-between code below:
 * constraints(Subengine::Constraints::SubdomainRequired) do
+* end
