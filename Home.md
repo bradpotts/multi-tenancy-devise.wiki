@@ -12,3 +12,7 @@ Documentation is in progress.
 ### Step 2 - Configure ActionMailer
 + Signup will fail if there's no mailer function.
 + Mailer is used for confirmation and password forget functions.
+
+### Step 3 - Mount the Engine in your Routes File
++ Mount the Engine in your Routes File
++ mount Subengine::Engine, :at => '/'
