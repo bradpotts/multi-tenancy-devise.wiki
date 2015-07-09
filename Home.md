@@ -33,9 +33,11 @@ Add the subengine extension to the top of all models for the routes configured i
     extend Subengine::ScopedTo
 
 #### Step 6 - Configure scopes in your controller
-Scope your controllers. Examples on github wiki or cdg-substarter app.
+Scope your controllers. Examples on github wiki or cdg-substarter app. <https://github.com/CoastDigitalGroup/cdg-subengine/wiki/Scoped-Controller-Example>Example here.</a>
 
-    .scoped_to(current_account)
+    .scoped_to(current_account)  
+    
+
   
   
   
