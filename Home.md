@@ -4,21 +4,20 @@ Multi-Tenancy engine with devise authentication is easy to incorporate into any 
 
 Documentation is in progress.
 
-### Step 1 - Install CDG Subengine GEM
-    gem install subengine
+#### Step 1 - Add Subengine to your gemfile
     gem 'subengine', '~> 0.9.9.4'
     bundle exec install
 
-### Step 2 - Configure ActionMailer
-+ Signup will fail if there's no mailer function.
-+ Mailer is used for confirmation and password forget functions.
+#### Step 2 - Configure ActionMailer
++ Mailer functions are required in order for subengine to operate.
++ Mailer is used for confirmation and password reset functions.
 
-### Step 3 - Mount the Engine in your Routes File
-+ Mount the Engine in your Routes File
+#### Step 3 - Mount the Engine in your Routes File
++ Add this line near the end of the routes file.
     mount Subengine::Engine, :at => '/'
 
-### Step 4 - Constrain the routs you want secured
-* Copy the **two** lines of code below.
-* Insert routes you want secure in-between code below:
+#### Step 4 - Constrain the routs you want secured
+Any route between these constraints will be secured and have multi-tenant functions.
+* Copy the block of code below.
     constraints(Subengine::Constraints::SubdomainRequired) do
     end
