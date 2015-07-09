@@ -52,7 +52,7 @@ Here is a simple scoped exanple controller.
       def destroy  
         @page.destroy  
         respond_to do |format|  
-          format.html { redirect_to pages_url, notice: 'Member Contact Information was Successfully Destroyed.' }  
+          format.html { redirect_to pages_url, notice: 'Page was Successfully Destroyed.' }  
           format.json { head :no_content }  
         end  
       end  
