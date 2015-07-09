@@ -19,5 +19,5 @@ Documentation is in progress.
 #### Step 4 - Constrain the routs you want secured
 Any route between these constraints will be secured and have multi-tenant functions.
 * Copy the block of code below.
-    constraints(Subengine::Constraints::SubdomainRequired) do
+    constraints(Subengine::Constraints::SubdomainRequired) do  
     end
