@@ -13,11 +13,10 @@ Documentation is in progress.
 + Mailer is used for confirmation and password reset functions.
 
 #### Step 3 - Mount the Engine in your Routes File
-+ Add this line near the end of the routes file.
+Add this line near the end of the routes file.  
     mount Subengine::Engine, :at => '/'
 
 #### Step 4 - Constrain the routs you want secured
-Any route between these constraints will be secured and have multi-tenant functions.
-* Copy the block of code below.
+Any route between these constraints will be secured and have multi-tenant functions. Copy the block of code below.  
     constraints(Subengine::Constraints::SubdomainRequired) do  
     end
