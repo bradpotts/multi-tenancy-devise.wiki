@@ -11,7 +11,11 @@ Multi-Tenancy engine with devise authentication is easy to incorporate into any 
     gem 'subengine', '~> 1.0.0'
     bundle exec install
 
-#### Step 2 - Configure ActionMailer
+#### Step 2 - Add and migrate subengine database tables
+    rake railties:install:migrations  
+    rake db:migrate
+
+#### Step 3 - Configure ActionMailer
 + Mailer functions are required in order for subengine to operate.
 + Mailer is used for confirmation and password reset functions.
 
