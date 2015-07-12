@@ -50,7 +50,7 @@ Scope your controllers. Examples on github wiki or cdg-substarter app.
 
 ### Additional Information
 
-#### Views - Subengine Views Can be Customized
+#### Subengine Views Can be Customized
 Once installed views can be generated and customized to your apps needs.
 
     rails generate subengine:views
