@@ -1,1 +1,1 @@
-=== How to Customize Views
+## How to Customize Views
