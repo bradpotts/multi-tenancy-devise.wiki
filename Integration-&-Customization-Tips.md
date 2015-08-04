@@ -5,7 +5,7 @@
     #loginbox {margin-top:50px;}  
 
 ### Tips for Customization  
-- Subengine uses twitter bootstrap/fontawesome for icons.  
+- Subengine uses twitter bootstrap framework and fontawesome for icons.  
 - Subengine views can be generated into your mainapp for customization.  
 - Subengine has three layouts.  
 -- **Welcome Layout** - Used for the start screen can be turned into a landing page.  
