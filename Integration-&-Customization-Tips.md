@@ -1,5 +1,4 @@
-# Custom Integration Into Apps  
-  
+   
 **Default Box Padding**  
   
     #loginbox {margin-top:50px;}  
