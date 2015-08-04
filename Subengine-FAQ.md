@@ -5,4 +5,4 @@ A: Yes by generating views into your main app. (See: [Generating Views](https://
 A: All user passwords are encrypted and cdg-subengine authenticates using [Devise](https://github.com/plataformatec/devise) gem.  
   
 **Q: What is multi-tenancy app?**  
-A: A multi-tenant application, or multi-tenancy means one app/database holds the data of multiple users. Even though there's pro/cons to each side, we find this far more efficient over running multiple apps and database. Multi-tenancy can be achieved multiple ways, most popular is through multiple db schemas or the method we elected foreign key scoping.  
+A: Multi-tenant applications, or multi-tenancy means one app/database holds the data for multiple users. Even though there's pro/cons to each side, we find this far more efficient over running multiple apps and database.   
