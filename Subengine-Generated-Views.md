@@ -1,5 +1,5 @@
 ### How to Customize Views
-Views can be copied to your app's directory and customized to suite your needs.
+Views can be copied to your app's directory and customized to your app's needs.
   
 #### Generate Views  
 Generate subengine views with the code below.  
