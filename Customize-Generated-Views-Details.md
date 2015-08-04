@@ -31,6 +31,7 @@ Generate subengine views with the code below.
 -- **layouts**  
 --- **subengine**  
 ---- applications.html.erb  
+---- dashboard.html.erb  
 ---- welcome.html.erb  
   
 -- **shared**  
