@@ -1,1 +1,0 @@
-## ActionMailer Setup - Mandrill
