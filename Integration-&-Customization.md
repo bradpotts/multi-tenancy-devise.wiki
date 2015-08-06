@@ -1,4 +1,8 @@
+Gravatar Support (Gravtastic gem)
    
+    current_user.gravatar_url
+
+
 **Default Box Padding**  
   
     #loginbox {margin-top:50px;}  
