@@ -1,4 +1,4 @@
-Gravatar Support (Gravtastic gem)
+**Gravatar Support (Gravtastic gem)**
    
     current_user.gravatar_url
 
