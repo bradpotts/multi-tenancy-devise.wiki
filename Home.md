@@ -61,6 +61,7 @@ Once installed views can be generated and customized to your apps needs.
     rails generate subengine:views  
   
 #### Having troubles ?  
-[https://github.com/CoastDigitalGroup/cdg-substarter](Multi-Tenant Starter App) v1.0.0  
-[https://github.com/CoastDigitalGroup/cdg-subengine/wiki](Documentation (Wiki))  
-[https://github.com/CoastDigitalGroup/cdg-subengine/issues](Issues & Bug Reports)  
+[Multi-Tenant Starter App](https://github.com/CoastDigitalGroup/cdg-substarter)  
+[Documentation (Github Wiki)](https://github.com/CoastDigitalGroup/cdg-subengine/wiki)  
+[Issues & Bug Reports](https://github.com/CoastDigitalGroup/cdg-subengine/issues)  
+[Managed by CoastDigitalGroup](http://coastdigitalgroup.com/)  
