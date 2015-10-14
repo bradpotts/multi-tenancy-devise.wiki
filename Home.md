@@ -5,7 +5,7 @@
 [![Gem Version](https://badge.fury.io/rb/subengine-devise.svg)](https://badge.fury.io/rb/subengine-devise)  
 
 ### CDG Subengine Documentation
-Subengine multi-tenant gem for ruby on rails devise authentication system.
+CDG subengine-devise gem adds multi-tenant and account management features to rails Devise gem. Plataformatec Devise and required custom Twitter Bootstrap Devise views included.  
 
 * Multi-tenancy using subdomain scoping and account_id column.
 * Adds basecamp style logins to devise authetication gem.  
@@ -21,7 +21,7 @@ Generate a user.rb file in your mainapp and add the code below
     include Subengine::UserStorage
   
 #### Step 2 - Add Subengine to your gemfile
-    gem 'subengine-devise', '~> 1.3.10'  
+    gem 'subengine-devise', '~> 1.4.0', require: 'subengine' 
     bundle exec install
 
 #### Step 3 - Add and migrate subengine database tables
