@@ -3,7 +3,7 @@
 [![Coverage Status](https://coveralls.io/repos/PHCNetworks/multi-tenancy-devise/badge.svg?branch=master&service=github)](https://coveralls.io/github/PHCNetworks/multi-tenancy-devise?branch=master)
 [![Build Status](https://travis-ci.org/PHCNetworks/multi-tenancy-devise.svg?branch=master)](https://travis-ci.org/PHCNetworks/multi-tenancy-devise)
 
-### CDG Mtdevise Documentation
+### Mtdevise (MultiTenancyDevise) Documentation
 PHC mtdevise gem adds multi-tenant and account management features to rails Devise gem. Plataformatec Devise and required custom Twitter Bootstrap Devise views included.  
 
 * Multi-tenancy using subdomain scoping and account_id column.
