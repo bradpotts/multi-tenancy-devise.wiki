@@ -1,6 +1,6 @@
 As of version 1.8.0 mtdevise has improved layouts customization abilities.  
     
-#### Regenerate Views
+#### Generate/Regenerate Views
 (Note: On file exist prompt use n for No so existing file customizations will not be overwritten.)   
   
 	rails generate mtdevise:views  
