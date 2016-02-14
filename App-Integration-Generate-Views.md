@@ -4,9 +4,9 @@ Views can be copied to your app's directory and customized to your app's needs.
 #### Generate Views  
 Generate subengine views with the code below.  
   
-    rails generate subengine:views
+    rails generate mtdevise:views
 
-#### Subengine Views Generated
+#### MTDevise Views Generated
  views  
 - **devise**  
 -- confirmations  
@@ -29,9 +29,14 @@ Generate subengine views with the code below.
 --- new.html.erb 
    
 - **layouts**  
--- **subengine**  
---- applications.html.erb  
+-- **mtdevise**  
+--- accounts.html.erb  
+--- accountsindex.html.erb 
+--- application.html.erb  
 --- dashboard.html.erb  
+--- signin.html.erb  
+--- signup.html.erb  
+--- useredit.html.erb  
 --- welcome.html.erb  
   
 - **shared**  
