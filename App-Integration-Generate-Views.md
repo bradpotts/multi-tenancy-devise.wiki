@@ -31,7 +31,7 @@ Generate subengine views with the code below.
 - **layouts**  
 -- **mtdevise**  
 --- accounts.html.erb  
---- accountsindex.html.erb 
+--- accountsindex.html.erb  
 --- application.html.erb  
 --- dashboard.html.erb  
 --- signin.html.erb  
