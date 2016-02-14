@@ -13,15 +13,19 @@ Mtdevise will generate a mtdevise folder located in your apps layouts location
   
 #### Custom Layout Description	
   
+  
 	**accountsindex.html.erb**  
 	-- User's acounts list page directly after a subdomainless signin from app's domain.  
   
+  
 	**signin.html.erb**  
 	-- This layout covers all user signin (account login) pages.  
-	  
+  
+  
 	**signup.html.erb**  
 	-- This layout covers all user signup (account registration) page.  
-	  
-	**Note: accountedit.html.erb is phased out for useredit.html.rb and can be removed.**  
+  
+  
+**Note: accountedit.html.erb is phased out for useredit.html.rb and can be removed.**  
   
   
