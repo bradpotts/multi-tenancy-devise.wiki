@@ -1,6 +1,5 @@
 [![security](https://hakiri.io/github/PHCNetworks/multi-tenancy-devise/master.svg)](https://hakiri.io/github/PHCNetworks/multi-tenancy-devise/master)
 [![Code Climate](https://codeclimate.com/github/PHCNetworks/multi-tenancy-devise/badges/gpa.svg)](https://codeclimate.com/github/PHCNetworks/multi-tenancy-devise)
-[![Build Status](https://travis-ci.org/PHCNetworks/multi-tenancy-devise.svg?branch=master)](https://travis-ci.org/PHCNetworks/multi-tenancy-devise)
 [![Gem Version](https://badge.fury.io/rb/mtdevise.svg)](https://badge.fury.io/rb/mtdevise)
 
 ### Mtdevise (MultiTenancyDevise) Documentation
@@ -72,3 +71,6 @@ Once installed views can be generated and customized to your apps needs.
 [Issues & Bug Reports](https://github.com/PHCNetworks/multi-tenancy-devise/issues)  
 [Past Security Patch Notes](https://github.com/PHCNetworks/multi-tenancy-devise/wiki/Critical-Security-Updates)  
 [Managed by PHCNetworks](http://phcnetworks.net)  
+  
+Project Status:[![Circle CI](https://circleci.com/gh/PHCNetworks/multi-tenancy-devise/tree/master.svg?style=svg)](https://circleci.com/gh/PHCNetworks/multi-tenancy-devise/tree/master)
+
