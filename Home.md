@@ -64,6 +64,8 @@ Scope your controllers. Examples on github wiki or multi-tenant starter app.
 Once installed views can be generated and customized to your apps needs.  
   
     rails generate mtdevise:views  
+    rake assets:clobber  
+    rake assets:precompile  
   
 #### Having troubles ?  
 [Multi-Tenant Starter App](https://github.com/PHCNetworks/multi-tenancy-starter-devise)  
