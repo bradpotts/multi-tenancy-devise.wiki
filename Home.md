@@ -42,7 +42,8 @@ All the routes you want to have multi-tenacy login functions goes in between the
 	end  
   
 #### Step 7 - Modifications to MainApp Controllers & Database  
-Your app needs modification to [controllers (example)](https://github.com/PHCNetworks/multi-tenancy-devise/wiki/Scoped-Controller-Example), plus add accounts_id to corresponding db table.  
+Your app needs modification to [controllers (example)](https://github.com/PHCNetworks/multi-tenancy-devise/wiki/Scoped-Controller-Example)  
+Any corresponding db database tables must have an accounts_id  
   
 	accounts_id  
   
