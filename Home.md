@@ -74,7 +74,7 @@ Once installed views can be generated and customized to your apps needs.
 [Multi-Tenant Starter App](https://github.com/PHCNetworks/multi-tenancy-starter-devise)  
 [Documentation (Github Wiki)](https://github.com/PHCNetworks/multi-tenancy-devise/wiki)  
 [Issues & Bug Reports](https://github.com/PHCNetworks/multi-tenancy-devise/issues)  
-[Past Security Patch Notes](https://github.com/PHCNetworks/multi-tenancy-devise/wiki/Critical-Security-Updates)
+[Past Security Patch Notes](https://github.com/PHCNetworks/multi-tenancy-devise/wiki/Critical-Security-Updates)  
 [Licence](https://github.com/PHCNetworks/multi-tenancy-devise/wiki/GPLv3-Licence)    
 [Warranty & Legal](https://github.com/PHCNetworks/multi-tenancy-devise/wiki/Warranty-&-Legal)    
 [Managed by PHCNetworks](http://phcnetworks.net)  
