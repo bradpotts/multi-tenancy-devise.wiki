@@ -1,4 +1,4 @@
-MTDevise will override devise default pathes.
+MTDevise will override devise default paths.
 
 ### The path for /signup  
   
