@@ -1,11 +1,13 @@
 MTDevise(2) has many improvements over the original 1.8.6
 
-2.5.0
+**Version 2.5.0**  
+  
 - Addition of ENV variable for mailer sender (ie no-reply@example.com)  
 - Extensive work to views (only for those using default views)
 - Transitioned 3/4 of forms from simple_form to form_for
 
-2.0.1
+**Version 2.0.1**  
+  
 - Tests fixes and removal of coveralls
 - Code cleanup in the spec folder
 - The removal of rolify and user roles
