@@ -1,3 +1,7 @@
+###2016-02-29 - Update to mtdevise - version 2.0.1+  
+  
+All security patches below carried on to version 2.0.
+
 ###2016-02-29 - Update to mtdevise - version 1.8.6
 
 **CVE-2016-2098** - There is a possible remote code execution vulnerability in Action Pack. This vulnerability has been assigned the CVE identifier CVE-2016-2098. Applications that pass unverified user input to the `render` method in a controller or a view may be vulnerable to a code injection. Impacted code will look like this: ```ruby class TestController < ApplicationController def show render params[:id] end end ``` An attacker could use the request parameters to coerce the above example to execute arbitrary ruby code.
