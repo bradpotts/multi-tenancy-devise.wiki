@@ -1,6 +1,6 @@
 MTDevise will override devise default pathes.
 
-The path for /signup:  
+### The path for /signup  
   
 Domain Example:
   
