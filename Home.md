@@ -18,16 +18,17 @@ PHC mtdevise(2) gem adds multi-tenant and account management features to rails D
 #### Step 1 - Add user model to your app (Must be Done First!!)
 Generate a user.rb file in your mainapp and add the code below 
 
-	rails g model User  
-	include Mtdevise::UserStorage  
+	rails g model User
+	include Mtdevise::UserStorage
   
 #### Step 2 - Add Mtdevise to your gemfile
-	gem 'mtdevise', '~> 2.5'
-	bundle exec install  
+  
+	gem 'mtdevise', '~> 2.5', '>= 2.5.2'
+	bundle exec install
 
 #### Step 3 - Add and migrate mtdevise database tables
-	rake railties:install:migrations  
-	rake db:migrate  
+	rake railties:install:migrations
+	rake db:migrate
   
 #### Step 4 - Configure ActionMailer
 + Mailer functions are required in order for mtdevise to operate.
