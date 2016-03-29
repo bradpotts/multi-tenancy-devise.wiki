@@ -8,7 +8,7 @@ Domain Example:
   
 Rails Path:
   
-	mtdevise.new_user_session_path
+	mtdevise.sign_up_path
   
 Example Code:
   
