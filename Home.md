@@ -2,7 +2,7 @@
 [![Code Climate](https://codeclimate.com/github/PHCNetworks/multi-tenancy-devise/badges/gpa.svg)](https://codeclimate.com/github/PHCNetworks/multi-tenancy-devise)
 [![Gem Version](https://badge.fury.io/rb/mtdevise.svg)](https://badge.fury.io/rb/mtdevise)
   
-### Mtdevise(2) 2.5 (MultiTenancyDevise) Documentation  
+### Mtdevise(2) 2.8 (MultiTenancyDevise) Documentation  
 PHC mtdevise(2) gem adds multi-tenant and account management features to rails Devise gem. Plataformatec Devise and required custom Twitter Bootstrap Devise views included.  
 
 * Multi-tenancy using subdomain scoping and account_id column.
@@ -21,7 +21,7 @@ Generate a user.rb file in your mainapp and add the code below
   
 #### Step 2 - Add Mtdevise to your gemfile
   
-	gem 'mtdevise', '~> 2.5', '>= 2.5.2'
+	gem 'mtdevise', '~> 2.8'
 	bundle exec install
 
 #### Step 3 - Add and migrate mtdevise database tables
@@ -29,8 +29,8 @@ Generate a user.rb file in your mainapp and add the code below
 	rake db:migrate
   
 #### Step 4 - Configure ActionMailer
-+ Mailer functions are required in order for mtdevise to operate.
-+ Mailer is used for confirmation and password reset functions.
+* Mailer functions are required in order for mtdevise to operate.
+* Mailer is used for confirmation and password reset functions.
 
 #### Step 5 - Mount the Engine in your Routes File
 Add this line at the end of the routes file.  
@@ -61,6 +61,11 @@ Add the mtdevise extension to the top of all models for the routes configured in
 Scope your controllers. Examples on github wiki or multi-tenant starter app.
 
 	.scoped_to(current_account)
+  
+#### Step 10 - Environment (ENV) Variables
+Set a sent from email address for confirmation and password reset emails [more info here.](https://github.com/PHCNetworks/multi-tenancy-devise/wiki/ENV---Environment-Variables)  .  
+  
+	PHC_MTDEVISE_SENDER = no_reply@example.com
   
 ### Additional Information  
   
